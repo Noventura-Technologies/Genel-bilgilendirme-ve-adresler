@@ -1,0 +1,1 @@
+# Genel-bilgilendirme-ve-adresler
