@@ -1,5 +1,10 @@
 # Genel Bilgilendirme ve Adresler
 
+## Web Siteleri
+
+- **Noventura Technologies:** https://noventura-technologies.github.io/Noventura-Technologies-Website/
+- **Noventura Games:** https://noventura-technologies.github.io/Noventura-Games-Website/
+
 ## Block Master
 
 - **Repo Adresi:** https://github.com/HaktanBeksan/Block-Master
