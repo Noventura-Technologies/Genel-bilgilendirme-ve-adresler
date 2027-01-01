@@ -2,8 +2,8 @@
 
 ## Web Siteleri
 
-- **Noventura Technologies:** https://noventura-technologies.github.io/Noventura-Technologies-Website/
-- **Noventura Games:** https://noventura-technologies.github.io/Noventura-Games-Website/
+- **Noventura Technologies:** https://noventura-technologies.github.io/Noventura-Technologies/
+- **Noventura Games:** https://noventura-technologies.github.io/Noventura-Games/
 
 ## Block Master
 
